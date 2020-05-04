@@ -1,6 +1,6 @@
 ### Developing using Dockerized MySQL
 
-Using Docker for MySQL, particularly for development and testing, has a lot of benefits.  The biggest benefit is that you can set things up such that everyone does not need to independently source starter databases in when working on  systems where these can be quite large and time-consuming.   Other benefits include easily enabling switching between various databases for different uses, or deploying different databases for testing migrations, running performance tests, or a starting with a known set of curated test data for automated regression testing.  
+Using Docker for MySQL, particularly for development and testing, has a lot of benefits.  The biggest benefit is that you can set things up such that everyone does not need to independently source starter databases in when working on  systems where these can be quite large and time-consuming.   Other benefits include easily enabling switching between various databases for different uses, or deploying different databases for testing migrations, running performance tests, or a starting with a known set of curated test data for automated regression testing. 
 This page aims to document some of the most common operations as a reference guide for those who wish to do this.
 
 For all of these examples, we will name our container “mysql-rwanda”, and walk through various scenarios assuming setting up a Rwanda-based development or test system.  The exact same process applies regardless of country or distribution.
