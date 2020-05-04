@@ -4,7 +4,7 @@ Overview of the artifacts within the RwandaEMR, and the CI systems configured fo
 
 |Artifact|CI System|
 |:-------|:---------|
-|addresshierarchyrwandaGithub|
+|addresshierarchyrwanda|Github|
 |calculation|OpenMRS Bamboo
 |formconcepts|Github (note, this is a fork from rubailly)|
 |groovy|OpenMRS Bamboo|
