@@ -1,11 +1,11 @@
 ### Distribution Build Process
 
 During the build process, each of the distribution packages in the RwandaEMR generates a build artifact with a 
-[standard structure](./distribution-package-structure.md).  This process uses various Maven plugins and pom.xml
+[standard structure](./Distribution-Package-Structure).  This process uses various Maven plugins and pom.xml
 configurations.  Without a standard community process for building to the intended structure, with 
-tools that most implementations follow to minimize boilerplate and facilitate standardization of packaging approaches,
-this project adapts from mature community efforts in order to develop a best practice for the RwandaEMR and with an 
-intention to and present these back to the OpenMRS community for consideration as broader standards, if useful.
+tools that most implementations follow to minimize boilerplate and facilitate standardization of packaging approaches, this project adapts from mature community efforts in order to develop a best practice for the RwandaEMR and with an intention to and present these back to the OpenMRS community for consideration as broader standards, if useful.
+
+## This is still a work in progress.  References are being made to the below:
 
 Resources:
 
