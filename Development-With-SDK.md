@@ -32,7 +32,7 @@ source my-sql-file;
 
 **Re-use a volume from a previously created Docker container and mount it in**
 
-- Create a Docker container, making sure you expose the /var/lib/mysql data as a volume [as described here](development-with-docker-mysql.md)
+- Create a Docker container, making sure you expose the /var/lib/mysql data as a volume [as described here](./Development-With-Docker-MySQL)
 - Create a new database and source in the data you wish to load, as in option 1 above
 - Once the data import is complete, create a zip archive on your host machine of /host-location-2
 - For future installs, you can start from this initial state by unzipping this and mounting it as the mysql data volume
