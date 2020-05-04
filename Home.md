@@ -10,19 +10,19 @@ Documentation is organized into several categories:
 
 ### Distribution codebase, structure, and processes
 
-- [Project Layout](./docs/distribution-project-layout.md)
-- [Package Structure](./docs/distribution-package-structure.md)
-- [Build Process](./docs/distribution-build-process.md)
+- [Project Layout](./Distribution-Project-Layout.md)
+- [Package Structure](./Distribution-Package-Structure.md)
+- [Build Process](./Distribution-Build-Process.md)
 
 ### Continuous Integration Processes
 
-- [CI Process Guide](./docs/ci-processes.md)
-- [CI Builds by Artifact](./docs/ci-plan-overview.md)
+- [CI Process Guide](./CI-Processes.md)
+- [CI Builds by Artifact](./CI-Plan-Overview.md)
 
 ### Development Processes
 
-- [Development with the OpenMRS SDK](./docs/development-with-sdk.md)
-- [Development with MySQL in Docker](./docs/development-with-docker-mysql.md)
+- [Development with the OpenMRS SDK](./Development-With-SDK.md)
+- [Development with MySQL in Docker](./Development-With-Docker-MySQL.md)
 
 ### Deployment Processes
 
