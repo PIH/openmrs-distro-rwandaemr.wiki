@@ -13,22 +13,22 @@ As additional distribution variations are added to this project, they should fol
 
 The following is a summary of the project layout:
 
-**.github/workflows**
+### .github/workflows
 Continuous integration configuration files. See [CI processes](./CI-Processes)
 
-**rwandaemr-imb-butaro**
+### rwandaemr-imb-butaro
 Maven sub-module, responsible for building package containing Butaro distribution package
 
-**rwandaemr-imb-rwinkwavu**
+### rwandaemr-imb-rwinkwavu
 Maven sub-module, responsible for building package containing Rwinkwavu distribution package|
 
-**tools**
+### tools
 Includes sub-directories for various tools - docker, vagrant, shell scripts, etc for dev / admin tasks
 
-**tests**
+### tests
 TBD.  This is where the refapp places their UI / Smoke tests written in Selenium.
 
-**pom.xml**
+### pom.xml
 Parent pom for distributions.  Also intended for use as a parent pom for RwandaEMR-specific modules
 
 ---
