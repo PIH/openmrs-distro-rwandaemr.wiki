@@ -21,17 +21,16 @@ are implemented across the country.
 
 The following is a summary of the project layout:
 
-|Folder                  |Description|
-|:------------------     |:------------|
-|.github/workflows       |Continuous integration configuration files. See [CI processes](./ci-processes.md)|
-|docker                  |Dockerfile(s), docker-compose files.|
-|docs                    |Detailed documentation, linked to from [README](../README.md)|
-|rwandaemr-imb-butaro    |Maven sub-module, responsible for building package containing Butaro distribution package|
-|rwandaemr-imb-rwinkwavu |Maven sub-module, responsible for building package containing Rwinkwavu distribution package|
-|scripts                 |Intended for any shell scripts, Vagrantfiles, etc. useful for dev/admin tasks|
-|tests                   |Intended for functional test scripts, automated ui/selenium/cucumber tests, etc|
-|README.md               |[Top-level documentation file](../README.md)|
-|pom.xml                 |Parent pom.  Also useful as a parent pom for distribution-specific modules|
+|Folder                              |Description|
+|:------------------------------     |:------------|
+|.github/workflows                   |Continuous integration configuration files. See [CI processes](./CI-Processes)|
+|docker                              |Dockerfile(s), docker-compose files.|
+|rwandaemr-imb-butaro                |Maven sub-module, responsible for building package containing Butaro distribution package|
+|rwandaemr-imb-rwinkwavu             |Maven sub-module, responsible for building package containing Rwinkwavu distribution package|
+|scripts                             |Intended for any shell scripts, Vagrantfiles, etc. useful for dev/admin tasks|
+|tests                               |Intended for functional test scripts, automated ui/selenium/cucumber tests, etc|
+|README.md                           |[Top-level documentation file](../README.md)|
+|pom.xml                             |Parent pom.  Also useful as a parent pom for distribution-specific modules|
 
 ---
 This is an adaptation based on:
