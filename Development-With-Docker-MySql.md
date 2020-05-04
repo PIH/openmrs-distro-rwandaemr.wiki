@@ -1,15 +1,9 @@
 ### Developing using Dockerized MySQL
 
-Using Docker for MySQL, particularly for development and testing, has a lot of benefits.  
-The biggest benefit is that you can set things up such that everyone does not need to independently source starter 
-databases in when working on  systems where these can be quite large and time-consuming.   
-Other benefits include easily enabling switching between various databases for different uses, 
-or deploying different databases for testing migrations, running performance tests, or a starting with a 
-known set of curated test data for automated regression testing.  
+Using Docker for MySQL, particularly for development and testing, has a lot of benefits.  The biggest benefit is that you can set things up such that everyone does not need to independently source starter databases in when working on  systems where these can be quite large and time-consuming.   Other benefits include easily enabling switching between various databases for different uses, or deploying different databases for testing migrations, running performance tests, or a starting with a known set of curated test data for automated regression testing.  
 This page aims to document some of the most common operations as a reference guide for those who wish to do this.
 
-For all of these examples, we will name our container “mysql-rwanda”, and walk through various scenarios assuming 
-setting up a Rwanda-based development or test system.  The exact same process applies regardless of country or distribution.
+For all of these examples, we will name our container “mysql-rwanda”, and walk through various scenarios assuming setting up a Rwanda-based development or test system.  The exact same process applies regardless of country or distribution.
 
 #### Create a new MySQL container (and run it)
 
@@ -38,8 +32,7 @@ The above does the following:
 $ docker exec -it mysql-rwanda bash
 root@46ac368b4cfe:/#
 ```
-For those used to working with VMs, this is sort of like the equivalent of “ssh”-ing into the machine.  
-Once in, you can run mysql commands just like if it was running locally:
+For those used to working with VMs, this is sort of like the equivalent of “ssh”-ing into the machine.  Once in, you can run mysql commands just like if it was running locally:
 
 ```
 root@46ac368b4cfe:/# mysql -uroot -proot
@@ -62,8 +55,7 @@ mysql>
 From here, you can query tables, source SQL backups into your DB, etc.
 
 For example, if you had a SQL Dump backup file located on your host at:  
-/host/location/of/choice/openmrs-backup.sql and you wanted to source this into a new DB in your container, 
-you’d run the following.  
+/host/location/of/choice/openmrs-backup.sql and you wanted to source this into a new DB in your container, you’d run the following.  
 
 ```
 mysql> create database openmrs default charset utf8;
@@ -78,15 +70,13 @@ This will work exactly like a native MySQL installation.  You would connect to l
 is that if you chose a different port to expose on your host machine (eg. 3308), then you would choose this port 
 in your connection_url.
 
-You should be able to connect from a local OpenMRS instance including the SDK, or from any SQL client that connects with
-JDBC/ODBC by specifying the appropriate server url, username, and password.
+You should be able to connect from a local OpenMRS instance including the SDK, or from any SQL client that connects with JDBC/ODBC by specifying the appropriate server url, username, and password.
 
 #### Stop your container:
 
 ```docker stop mysql-rwanda```
 
-This stops the container but does not delete any state or data.  
-You can start it back up again from where you left off with the docker start command below
+This stops the container but does not delete any state or data.  You can start it back up again from where you left off with the docker start command below
 
 #### Start your container back up again
 
