@@ -11,8 +11,8 @@ The benefits of this approach are the following:
 * **Comprehensive**:  All artifacts making up the OpenMRS distribution are present
 * **Understandable**: Artifacts are clearly organized 
 * **Componentized**:  Each consituent component is easily identifiable.
-* **Updateable**:     Configurations can be updated without full deployments. Tools can incrementally update.
-* **Flexible**:       Package is deployment agnostic and can be installed to Docker, SDK, VM, etc as appropriate
+* **Updateable**:     Updates possible without full deployments. Tools can incrementally update.
+* **Flexible**:       Deployment agnostic - can be installed to Docker, SDK, VM, etc as appropriate
 
 This directory structure is as follows:
 
