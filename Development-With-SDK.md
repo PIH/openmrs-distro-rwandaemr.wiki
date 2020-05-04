@@ -15,7 +15,7 @@ at the [OpenMRS SDK Wiki page](https://wiki.openmrs.org/display/docs/OpenMRS+SDK
 For the RwandaEMR, our recommendation is to use Docker to run MySQL for your development environment.  Docker-based 
 MySQL images are fast to create, perform equally well, and are extremely flexible.  They also allow for some additional
 options that can greatly speed development, that are not easily possible with a non-Docker setup.
-For more details, see [development with Dockerized MySQL](./development-with-docker-mysql.md).
+For more details, see [development with Dockerized MySQL](./Development-With-Docker-MySQL).
 
 In many cases with the RwandaEMR, it is not possible to start up the system without use of an existing database, 
 typically a backup of a test server or other existing instance that has been anonymized and cleaned.  
