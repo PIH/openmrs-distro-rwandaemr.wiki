@@ -1,29 +1,7 @@
 Rwanda EMR Distribution
 =======================
 
-This project represents the OpenMRS RwandaEMR set of distribution packages.  
+This wiki represents the technical documentation for the OpenMRS RwandaEMR distribution.
 
-This includes documentation, development, testing, and deployment tools that enable 
-packaging and implementation of several RwandaEMR package versions.
+Please see the guide on the right for the specific pages of documentation that are available.
 
-Documentation is organized into several categories:
-
-### Distribution codebase, structure, and processes
-
-- [Project Layout](./Distribution-Project-Layout)
-- [Package Structure](./Distribution-Package-Structure)
-- [Build Process](./Distribution-Build-Process)
-
-### Continuous Integration Processes
-
-- [CI Process Guide](./CI-Processes)
-- [CI Builds by Artifact](./CI-Plan-Overview)
-
-### Development Processes
-
-- [Development with the OpenMRS SDK](./Development-With-SDK)
-- [Development with MySQL in Docker](./Development-With-Docker-MySQL)
-
-### Deployment Processes
-
-- [Dockerized Deployment Overview](./Dockerized-Deployment)
