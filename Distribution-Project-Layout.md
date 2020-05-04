@@ -1,4 +1,4 @@
-### Layout of distribution project codebase
+## Layout of distribution project codebase
 
 The openmrs-distro-rwandaemr project contains the docker files, scripts, and other tools responsible for creating a versioned distribution package out of component artifacts.  These artifacts include the OpenMRS core  web application, OpenMRS modules, OWAs, configurations, and other components.  The distribution project includes specifications for each of these and how they are packaged together for deployment.  This project also contains various scripts and tools that enable deployment of the distribution into development, test, and production environments and which enable development, testing, and continuous integration workflows.
 
@@ -32,7 +32,7 @@ Includes sub-directories for various tools that are useful for development, test
 ## tests
 This is yet to be determined.  This is where the OpenMRS reference application places their UI / Smoke tests written in Selenium within the openmrs-distro-referenceapplication project.  Other projects may choose to keep this in a separate repository, so this is still TBD.
 
-### pom.xml
+## pom.xml
 
 Parent pom for distributions.  This is also intended for use as a parent pom for RwandaEMR-specific modules, as the idea is that all modules would want to stay aligned on the versions of all dependencies that they might declare within their own pom files.
 
