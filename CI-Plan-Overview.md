@@ -1,6 +1,6 @@
 ### Continuous Integration Plan Overview
 
-The following is an overview of the artifacts within the RwandaEMR, and the CI systems configured for each.
+Overview of the artifacts within the RwandaEMR, and the CI systems configured for each.
 
 |Artifact|CI System|
 |:-------|:---------|
