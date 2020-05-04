@@ -4,10 +4,9 @@ Docker and docker-compose are widely used tools that enable development, testing
 connected services to be deployed consistently and easily across platforms.
 
 In the OpenMRS community today, there are no "official" Docker images or packages that are consistently adopted,
-though several groups are utilizing Docker across a combination of development, testing, and production servers.  There
-are many best practices that the RwandaEMR project should adopt in order to create high quality and useful Docker images
-and docker-compose files.  There are also points in which it would be valuable to work within the OpenMRS community
-to create and maintain general purpose images and develop best practice processes that other groups may follow.
+though several groups are utilizing Docker across a combination of development, testing, and production servers.  
+
+There are many best practices that the RwandaEMR project should adopt in order to create high quality and useful Docker images and docker-compose files.  There are also points in which it would be valuable to work within the OpenMRS community to create and maintain general purpose images and develop best practice processes that other groups may follow.
 
 #### Approach:
 
