@@ -1,11 +1,11 @@
-### Developing using Dockerized MySQL
+## Developing using Dockerized MySQL
 
 Using Docker for MySQL, particularly for development and testing, has a lot of benefits.  The biggest benefit is that you can set things up such that everyone does not need to independently source starter databases in when working on  systems where these can be quite large and time-consuming.   Other benefits include easily enabling switching between various databases for different uses, or deploying different databases for testing migrations, running performance tests, or a starting with a known set of curated test data for automated regression testing. 
 This page aims to document some of the most common operations as a reference guide for those who wish to do this.
 
 For all of these examples, we will name our container “mysql-rwanda”, and walk through various scenarios assuming setting up a Rwanda-based development or test system.  The exact same process applies regardless of country or distribution.
 
-#### Create a new MySQL container (and run it)
+### Create a new MySQL container (and run it)
 
 ```
 docker run --name mysql-rwanda -d -p 3308:3306 -e MYSQL_ROOT_PASSWORD=root \
@@ -64,7 +64,7 @@ mysql> source /container/location/of/choice/openmrs-backup.sql
 
 Note that we need to refer to the location in the container, not the location on the host:
 
-#### Access your container
+### Access your container
 
 This will work exactly like a native MySQL installation.  You would connect to localhost.  The only difference
 is that if you chose a different port to expose on your host machine (eg. 3308), then you would choose this port 
@@ -72,23 +72,23 @@ in your connection_url.
 
 You should be able to connect from a local OpenMRS instance including the SDK, or from any SQL client that connects with JDBC/ODBC by specifying the appropriate server url, username, and password.
 
-#### Stop your container:
+### Stop your container:
 
 ```docker stop mysql-rwanda```
 
 This stops the container but does not delete any state or data.  You can start it back up again from where you left off with the docker start command below
 
-#### Start your container back up again
+### Start your container back up again
 
 ```docker start mysql-rwanda```
 
 This starts an existing container back up if you had previously stopped it (or it had stopped due to a computer restart, etc)
 
-#### View the logs
+### View the logs
 
 ```docker logs mysql-rwink```
 
-#### Delete the container if done with it or if you want to recreate from scratch
+### Delete the container if done with it or if you want to recreate from scratch
 
 ```
 docker stop mysql-rwanda
