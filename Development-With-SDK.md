@@ -63,8 +63,8 @@ Run "mvn openmrs-sdk:setup" (from any directory):
 * For "Distribution" or "Platform" chose "Distribution"
 * For distribution version chose "Other...."
 * For the distribution, use this module "org.openmrs.distro:<artifactId>:<version>"
-   - artifactId: [rwandaemr-imb-butaro](../imb-butaro/pom.xml)
-   - artifactId: [rwandaemr-imb-rwinkwavu](../imb-rwinkwavu/pom.xml)
+   - artifactId: [rwandaemr-imb-butaro](https://github.com/PIH/openmrs-distro-rwandaemr/blob/master/rwandaemr-imb-butaro/pom.xml)
+   - artifactId: [rwandaemr-imb-rwinkwavu](https://github.com/PIH/openmrs-distro-rwandaemr/blob/master/rwandaemr-imb-rwinkwavu/pom.xml)
    - version:  Use the version within the ```<parent><version></version></parent>``` tags
 * Choose the port to run tomcat on (usually 8080)
 * Choose port to debug on (usually 1044)
