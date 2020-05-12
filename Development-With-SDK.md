@@ -66,6 +66,7 @@ Run "mvn openmrs-sdk:setup" (from any directory):
    - artifactId: [rwandaemr-imb-butaro](https://github.com/PIH/openmrs-distro-rwandaemr/blob/master/rwandaemr-imb-butaro/pom.xml)
    - artifactId: [rwandaemr-imb-rwinkwavu](https://github.com/PIH/openmrs-distro-rwandaemr/blob/master/rwandaemr-imb-rwinkwavu/pom.xml)
    - version:  Use the version within the ```<parent><version></version></parent>``` tags
+   - (_example for installing the butaro distro_: org.openmrs.distro:rwandaemr-imb-butaro:1.1.0-SNAPSHOT)
 * Choose the port to run tomcat on (usually 8080)
 * Choose port to debug on (usually 1044)
 * Chose how you want to use MySQL - you should use option #3 and configure to point at the Docker container created above.
