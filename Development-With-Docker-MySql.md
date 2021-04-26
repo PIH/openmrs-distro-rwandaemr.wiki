@@ -11,7 +11,7 @@ For all of these examples, we will name our container “mysql-rwanda”, and wa
 docker run --name mysql-rwanda -d -p 3308:3306 -e MYSQL_ROOT_PASSWORD=root \
            -v /host-location-1:/share \
            -v /host-location-2:/container/location/of/choice \
-            mysql:5.6 --character-set-server=utf8 --collation-server=utf8_unicode_ci --max_allowed_packet=1G
+            mysql:5.6 --character-set-server=utf8 --collation-server=utf8_general_ci --max_allowed_packet=1G
 ```
 
 The above does the following:
