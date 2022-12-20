@@ -62,13 +62,14 @@ Run "mvn openmrs-sdk:setup" (from any directory):
   - This will determine the subdirectory off ~/openmrs/ for the server installation
 * For "Distribution" or "Platform" chose "Distribution"
 * For distribution version chose "Other...."
-* For the distribution, use this module "org.openmrs.distro:<artifactId>:<version>"
+* For the distribution, use this module "org.openmrs.distro:<artifactId><version>"
    - 1.x Butaro artifactId: [rwandaemr-imb-butaro](https://github.com/PIH/openmrs-distro-rwandaemr-imb/blob/1.x/rwandaemr-imb-butaro/pom.xml)
    - 1.x Rwinkwavu artifactId: [rwandaemr-imb-rwinkwavu](https://github.com/PIH/openmrs-distro-rwandaemr-imb/blob/1.x/rwandaemr-imb-rwinkwavu/pom.xml)
-   - 2.x artifactId: [rwandaemr-imb](https://github.com/PIH/openmrs-distro-rwandaemr-imb/blob/master/pom.xml)
+   - 2.x Butaro artifactId: [rwandaemr-imb-butaro](https://github.com/PIH/openmrs-distro-rwandaemr-imb/blob/master/rwandaemr-imb-butaro/pom.xml)
+   - 2.x Rwinkwavu artifactId: [rwandaemr-imb-rwinkwavu](https://github.com/PIH/openmrs-distro-rwandaemr-imb/blob/master/rwandaemr-imb-rwinkwavu/pom.xml)
    - version:  Use the version within the ```<parent><version></version></parent>``` tags
    - (_example for installing the Butaro 1.x distro_: org.openmrs.distro:rwandaemr-imb-butaro:1.1.0-SNAPSHOT)
-   - (_example for installing the Butaro 2.x distro_: org.openmrs.distro:rwandaemr-imb:2.0.0-SNAPSHOT)
+   - (_example for installing the Butaro 2.x distro_: org.openmrs.distro:rwandaemr-imb-butaro:2.0.0-SNAPSHOT)
 * Choose the port to run tomcat on (usually 8080)
 * Choose port to debug on (usually 1044)
 * Chose how you want to use MySQL - you should use option #3 and configure to point at the Docker container created above.
